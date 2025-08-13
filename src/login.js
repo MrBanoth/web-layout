@@ -3,6 +3,10 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faUser } from '@fortawesome/free-solid-svg-icons';
 
 function Login() {
+   const goHome = () => {
+        window.location.href = '/'; 
+    };
+
     return (
         <div className='container'>
             <div className='row mt-5 justify-content-center text-center'>
@@ -36,6 +40,7 @@ function Login() {
                             </button>
                         </div>
                     </form>
+                   <button className='btn btn-warning mt-3 shadow-sm '  onClick={() => goHome()}>click for icons</button>
                 </div>
             </div>
         </div>
